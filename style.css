@@ -14,11 +14,16 @@ body {
   font-family: "Lucida Console", "Courier New", monospace;
 }
 
+.container {
+  width: 810px;
+  max-width: 100%;
+  margin: 0 auto 10px;
+}
+
 .hero-image {
   background-image: url("images/banner.jpg");
   background-color: #76C0EC;
   height: 100px;
-  width: 810px;
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
