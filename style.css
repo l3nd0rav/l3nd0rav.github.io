@@ -24,4 +24,11 @@ body {
   position: relative;
 }
 
-
+.hero-text {
+  text-align: left;
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
