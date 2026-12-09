@@ -18,17 +18,18 @@ body {
   background-image: url("images/banner.jpg");
   background-color: #76C0EC;
   height: 100px;
+  width: 810px;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
   position: relative;
 }
 
 .hero-text {
   text-align: left;
   position: absolute;
-  top: 30%;
-  left: 30%;
+  top: 50%;
+  left: 40%;
   transform: translate(-50%, -50%);
-  color: white;
+  color: #F70063;
 }
