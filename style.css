@@ -9,7 +9,14 @@ Totu diskussiooniklubi stylesheet
   accent-color: #CB7087;
 }
 
-body {
-  background-image: url("https://frutigeraeroarchive.org/images/wallpapers/vectordelia/vectordelia_72.jpg");
-  background-color: #FFF6DC;
+#container { 
+  max-width: 1470px;
+ /* this is the width of your layout! */
+  margin: 0 auto;
+  margin-top:25px;
+ /* this centers the entire page */
+        body {
+          background-image: url("https://frutigeraeroarchive.org/images/wallpapers/vectordelia/vectordelia_72.jpg");
+          background-color: #FFF6DC;
+        }
 }
