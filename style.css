@@ -1,1 +1,11 @@
+/*
+Totu diskussiooniklubi stylesheet
+*/
+:root {
+  --dark-blue: #425B9A;
+  --lighter-blue: #76C0EC;
+  --yellowy-off-white: #FFF6DC;
+  --blush-pink: #FF95A5;
+  accent-color: #CB7087;
+}
 
