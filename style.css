@@ -27,7 +27,7 @@ body {
 .hero-image {
   background-image: url("images/lol.jpg");
   background-color: #76C0EC;
-  height: 200px;
+  height: 100px;
   width: 810px;
   background-position: center;
   background-repeat: no-repeat;
