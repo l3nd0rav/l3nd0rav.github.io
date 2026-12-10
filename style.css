@@ -21,11 +21,11 @@ body {
   max-width: 100%;
   min-height: 100vh; /* Stretches the 810px column to the very bottom of the screen */
   margin: 0 auto 10px;
-  background-color: #76C0EC; 
+  background-color: white; 
 }
 
 .hero-image {
-  background-image: url("images/cdaf964a59581c5f646345fc0a682fe0.jpg");
+  background-image: url("images/lol.jpg");
   background-color: #76C0EC;
   height: 200px;
   width: 810px;
