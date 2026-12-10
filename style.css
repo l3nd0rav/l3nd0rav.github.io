@@ -12,6 +12,7 @@ Totu diskussiooniklubi stylesheet
 body {
   margin: 0;
   font-family: "Lucida Console", "Courier New", monospace;
+  background-image: url("images/fe4259f2be478e01b632e97f49af952c.jpg");
   background-color: var(--yellowy-off-white); /* Outer page color around the 810p */
 }
 
@@ -24,7 +25,7 @@ body {
 }
 
 .hero-image {
-  background-image: url("images/images/cdaf964a59581c5f646345fc0a682fe0.jpg");
+  background-image: url("images/cdaf964a59581c5f646345fc0a682fe0.jpg");
   background-color: #76C0EC;
   height: 200px;
   width: 810px;
