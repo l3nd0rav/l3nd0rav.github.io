@@ -11,7 +11,7 @@ Totu diskussiooniklubi stylesheet
 
 body {
   margin: 0;
-  font-family: "Lucida Console", "Courier New", monospace;
+  font-family: URW Chancery L, cursive;
   background-image: url("images/Untitled design.png");
   background-color: var(#692c92); /* Outer page color around the 810p */
 }
