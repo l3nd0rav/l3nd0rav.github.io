@@ -45,6 +45,11 @@ body {
   color: white;
 }
 
+.hero-text h1 {
+  font-size: 60px;
+  white-space: nowrap; 
+}
+
 ul {
   list-style-type: none;
   margin: 0;
