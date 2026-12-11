@@ -33,6 +33,7 @@ body {
   background-repeat: no-repeat;
   background-size: 810px 100px;
   position: relative;
+  overflow: hidden;
 }
 
 .hero-text {
